@@ -33,19 +33,20 @@ export const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden">
       {/* Bg */}
-      <div className="absolute inset-0">
+{/*    <div className="absolute inset-0">
         <img
           src="/hero-bg.jpg"
           alt="Hero image"
           className="w-full h-full object-cover opacity-40"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/80 to-background" />
-      </div>
+      </div> */}
 
       {/* Green Dots */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {[...Array(30)].map((_, i) => (
           <div
+            key={i}
             className="absolute w-1.5 h-1.5 rounded-full opacity-60"
             style={{
               backgroundColor: "#20B2A6",
@@ -98,7 +99,14 @@ export const Hero = () => {
               <Button size="lg">
                 Explore my work <ArrowRight className="w-5 h-5" />
               </Button>
-              <AnimatedBorderButton>
+              <AnimatedBorderButton
+                onClick={() => {
+                  const link = document.createElement("a");
+                  link.href = "/documents/sascha-acher-cv.pdf";
+                  link.download = "sascha-acher-cv.pdf";
+                  link.click();
+                }}
+               >
                 <Download className="w-5 h-5" />
                 Download CV
               </AnimatedBorderButton>

@@ -1,18 +1,14 @@
 import logo from "@/assets/images/logo-web.png";
-import { Button } from "@/components/Button";
 
 const navLinks = [
     { href: "#about", label: "About" },
-    { href: "#projects", label: "Projects" },
-    { href: "#casestudies", label: "Case Studies" },
     { href: "#experience", label: "Experience" },
-    { href: "#testimonials", label: "Testimonials" },
 ];
 
 export const Navbar = () => {
     return (
         <header className="fixed inset-x-0 top-0 z-50 bg-transparent py-5">
-            <nav className="container mx-auto flex items-center justify-between px-6">
+            <nav className="container mx-auto flex items-center justify-between gap-2 px-4 md:px-6">
                 <a href="#home" aria-label="Sascha Acher - Home">
                     <img
                         src={logo}
@@ -26,7 +22,7 @@ export const Navbar = () => {
                         <a
                             href={link.href}
                             key={link.href}
-                            className="rounded-full px-4 py-2 text-sm
+                            className="rounded-full px-2 md:px-4 py-2 text-sm
                                 text-muted-foreground
                                 transition-colors duration-200
                                 hover:bg-surface
@@ -38,7 +34,14 @@ export const Navbar = () => {
                 </div>
 
                 {/* CTA */}
-                <div><Button size="sm">Contact me</Button></div>
+                <a
+                    href="#contact"
+                    className="rounded-full bg-primary text-primary-foreground
+                    px-4 py-2 text-sm font-medium whitespace-nowrap
+                    hover:bg-primary/90 transition-colors shadow-lg shadow-primary/25"
+                >
+                    Contact me
+                </a>
             </nav>
         </header>
     );
