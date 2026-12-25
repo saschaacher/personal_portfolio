@@ -6,21 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>portfolio-website</title>
     <script>
-    const navigation = performance.getEntriesByType("navigation")[0];
+      const navigation = performance.getEntriesByType("navigation")[0];
 
-    if (navigation?.type === "reload") {
+      if (navigation?.type === "reload") {
         history.scrollRestoration = "manual";
         history.replaceState(
-            history.state,
-            "",
-            location.pathname + location.search
+          history.state,
+          "",
+          location.pathname + location.search,
         );
 
-        window.addEventListener("load", () => {
+        window.addEventListener(
+          "load",
+          () => {
             window.scrollTo({ top: 0, behavior: "instant" });
-        }, { once: true });
-    }
-</script>
+          },
+          { once: true },
+        );
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

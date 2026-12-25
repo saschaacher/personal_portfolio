@@ -1,3 +1,3 @@
 export const Services = () => {
-    return <section>Services</section>
+  return <section>Services</section>;
 };

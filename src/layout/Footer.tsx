@@ -1,9 +1,13 @@
-import { Github, Linkedin, Twitter, Heart } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import logo from "@/assets/images/logo-web.png";
 
 const socialLinks = [
   { icon: Github, href: "https://github.com/saschaacher", label: "GitHub" },
-  { icon: Linkedin, href: "https://www.linkedin.com/in/sashaacher/", label: "LinkedIn" },
+  {
+    icon: Linkedin,
+    href: "https://www.linkedin.com/in/sashaacher/",
+    label: "LinkedIn",
+  },
 ];
 
 const footerLinks = [
@@ -21,14 +25,9 @@ export const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-8">
           {/* Logo & Copyright */}
           <div className="text-center md:text-left">
-  <a href="#home" aria-label="Sascha Acher - Home">
-                    <img
-                        src={logo}
-                        alt="Sascha Acher"
-                        className="h-10 w-auto"
-                    />
-                </a>
-
+            <a href="#home" aria-label="Sascha Acher - Home">
+              <img src={logo} alt="Sascha Acher" className="h-10 w-auto" />
+            </a>
 
             <p className="text-sm text-muted-foreground mt-2">
               © {currentYear} Sascha Acher. All rights reserved.
@@ -38,7 +37,8 @@ export const Footer = () => {
           {/* Links */}
           <nav className="flex flex-wrap justify-center gap-6">
             {footerLinks.map((link) => (
-              <a key={link.href}
+              <a
+                key={link.href}
                 href={link.href}
                 className="text-sm text-muted-foreground hover:text-foreground transition-colors"
               >
@@ -50,7 +50,9 @@ export const Footer = () => {
           {/* Social Links */}
           <div className="flex items-center gap-4">
             {socialLinks.map((social) => (
-              <a target="_blank" rel="noopener noreferrer"
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
                 key={social.label}
                 href={social.href}
                 aria-label={social.label}

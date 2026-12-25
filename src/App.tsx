@@ -13,22 +13,22 @@ import { Footer } from "./layout/Footer";
 function App() {
   return (
     <div className="min-h-screen overflow-x-hidden">
-        <Navbar />
-        <main className="pt-24">
-            <Hero />
-            <About />
-            <Experience />
-            <Contact />
-{/*            <Projects /> */}
-{/*            <CaseStudies />
+      <Navbar />
+      <main className="pt-24">
+        <Hero />
+        <About />
+        <Experience />
+        <Contact />
+        {/*            <Projects /> */}
+        {/*            <CaseStudies />
             <Skills />
             <Services />
             <Testimonials />
             <Contact /> */}
-        </main>
-        <Footer />
+      </main>
+      <Footer />
     </div>
-  )
+  );
 }
 
 export default App;

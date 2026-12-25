@@ -4,37 +4,44 @@ import {
   ChevronDown,
   Github,
   Linkedin,
-  Twitter,
   Download,
 } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const skills = [
-    "Python",
-    "TypeScript",
-    "SQL",
-    "React",
-    "Next.js",
-    "FastAPI",
-    "PostgreSQL",
-    "Apache Spark",
-    "AWS",
-    "Azure",
-    "Terraform",
-    "Docker",
-    "GitHub Actions",
-    "PyTorch",
-    "LLMs",
-    "Data Engineering",
-    "Quantitative Analytics",
+  "Python",
+  "TypeScript",
+  "SQL",
+  "React",
+  "Next.js",
+  "FastAPI",
+  "PostgreSQL",
+  "Apache Spark",
+  "AWS",
+  "Azure",
+  "Terraform",
+  "Docker",
+  "GitHub Actions",
+  "PyTorch",
+  "LLMs",
+  "Data Engineering",
+  "Quantitative Analytics",
 ];
+
+// Generated once, outside the component, so the dots don't jump on re-render
+const dots = Array.from({ length: 30 }, () => ({
+  left: Math.random() * 100,
+  top: Math.random() * 100,
+  duration: 15 + Math.random() * 20,
+  delay: Math.random() * 5,
+}));
 
 export const Hero = () => {
   return (
-<section id="home" className="relative overflow-hidden">
-{/*    <section className="relative min-h-screen flex items-center overflow-hidden"> */}
+    <section id="home" className="relative overflow-hidden">
+      {/*    <section className="relative min-h-screen flex items-center overflow-hidden"> */}
       {/* Bg */}
-{/*    <div className="absolute inset-0">
+      {/*    <div className="absolute inset-0">
         <img
           src="/hero-bg.jpg"
           alt="Hero image"
@@ -45,18 +52,16 @@ export const Hero = () => {
 
       {/* Green Dots */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        {[...Array(30)].map((_, i) => (
+        {dots.map((dot, i) => (
           <div
             key={i}
             className="absolute w-1.5 h-1.5 rounded-full opacity-60"
             style={{
               backgroundColor: "#20B2A6",
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              animation: `slow-drift ${
-                15 + Math.random() * 20
-              }s ease-in-out infinite`,
-              animationDelay: `${Math.random() * 5}s`,
+              left: `${dot.left}%`,
+              top: `${dot.top}%`,
+              animation: `slow-drift ${dot.duration}s ease-in-out infinite`,
+              animationDelay: `${dot.delay}s`,
             }}
           />
         ))}
@@ -77,21 +82,20 @@ export const Hero = () => {
             {/* Headline */}
             <div className="space-y-4">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
-    Ideas into <span className="text-primary">systems.</span>
-    <br />
-    Systems into
-    <br />
-    <span className="font-serif italic font-normal text-primary">
-        impact.
-    </span>
-</h1>
+                Ideas into <span className="text-primary">systems.</span>
+                <br />
+                Systems into
+                <br />
+                <span className="font-serif italic font-normal text-primary">
+                  impact.
+                </span>
+              </h1>
 
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                I'm Sascha Acher, a software and data engineer working
-                at the intersection of cloud architecture, artificial
-                intelligence and quantitative analysis. I turn complex
-                problems into scalable, reliable and production-ready
-                systems.
+                I'm Sascha Acher, a software and data engineer working at the
+                intersection of cloud architecture, artificial intelligence and
+                quantitative analysis. I turn complex problems into scalable,
+                reliable and production-ready systems.
               </p>
             </div>
 
@@ -107,7 +111,7 @@ export const Hero = () => {
                   link.download = "sascha-acher-cv.pdf";
                   link.click();
                 }}
-               >
+              >
                 <Download className="w-5 h-5" />
                 Download CV
               </AnimatedBorderButton>
@@ -115,11 +119,9 @@ export const Hero = () => {
 
             {/* Social Links */}
             <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
-              <span className="text-sm text-muted-foreground">
-                Find me on:
-              </span>
+              <span className="text-sm text-muted-foreground">Find me on:</span>
 
-            {[
+              {[
                 {
                   icon: Github,
                   href: "https://github.com/saschaacher",
@@ -131,19 +133,18 @@ export const Hero = () => {
                   label: "LinkedIn",
                 },
               ].map((social) => (
-            <a
-              key={social.label}
-              href={social.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={social.label}
-              className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
-            >
-                <social.icon className="w-5 h-5" />
-            </a>
-          ))}
-        </div>
-
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={social.label}
+                  className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
+                >
+                  <social.icon className="w-5 h-5" />
+                </a>
+              ))}
+            </div>
           </div>
           {/* Right Column - Profile Image */}
           <div className="relatice animate-fade-in animation-delay-300">
@@ -219,4 +220,3 @@ export const Hero = () => {
     </section>
   );
 };
-

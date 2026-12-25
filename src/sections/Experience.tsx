@@ -9,14 +9,7 @@ const experiences = [
     company: "Sasha Intelligence",
     description:
       "Building AI-assisted engineering solutions focused on application modernisation, cloud infrastructure and customer ownership. Working directly with businesses to transform prototypes into independently hosted, maintainable applications.",
-    technologies: [
-      "Python",
-      "TypeScript",
-      "AWS",
-      "Terraform",
-      "React",
-      "LLMs",
-    ],
+    technologies: ["Python", "TypeScript", "AWS", "Terraform", "React", "LLMs"],
     current: true,
   },
   {
@@ -57,14 +50,7 @@ const experiences = [
     company: "Version 1 / Companies House",
     description:
       "Modernised business-critical government systems spanning approximately 200,000 lines of legacy Perl. Reverse-engineered complex enterprise architectures and contributed to technical pre-sales, financial data engineering and AI proofs of concept.",
-    technologies: [
-      "Perl",
-      "Python",
-      "Java",
-      "Oracle",
-      "AWS",
-      "KDB+",
-    ],
+    technologies: ["Perl", "Python", "Java", "Oracle", "AWS", "KDB+"],
     current: false,
   },
   {
@@ -104,14 +90,7 @@ const experiences = [
     company: "Schroders",
     description:
       "Developed data pipelines, backend services and reporting applications supporting sustainability analytics. Integrated cloud-native applications with AWS infrastructure and enterprise identity management systems.",
-    technologies: [
-      "Python",
-      "Django",
-      "Airflow",
-      "AWS",
-      "Redshift",
-      "React",
-    ],
+    technologies: ["Python", "Django", "Airflow", "AWS", "Redshift", "React"],
     current: false,
   },
   {
@@ -136,12 +115,7 @@ const experiences = [
     company: "J.P. Morgan",
     description:
       "Developed backend services and frontend applications for credit technology, supporting real-time compliance approval workflows within an enterprise financial environment.",
-    technologies: [
-      "Python",
-      "React",
-      "C++",
-      "OpenFin",
-    ],
+    technologies: ["Python", "React", "C++", "OpenFin"],
     current: false,
   },
   {
@@ -150,14 +124,7 @@ const experiences = [
     company: "Barclays Cyber Security",
     description:
       "Supported production deployment of machine learning models for cybersecurity and fraud detection. Developed APIs, data pipelines and experimental cloud-native analytics services integrating machine learning and natural language processing.",
-    technologies: [
-      "Python",
-      "TensorFlow",
-      "PyTorch",
-      "AWS",
-      "Neo4j",
-      "NLP",
-    ],
+    technologies: ["Python", "TensorFlow", "PyTorch", "AWS", "Neo4j", "NLP"],
     current: false,
   },
   {
@@ -166,12 +133,7 @@ const experiences = [
     company: "iWebGate, Australia",
     description:
       "Contributed to low-latency peer-to-peer communication systems and high-performance web server development. Modernised desktop software and coordinated engineering activities across distributed teams.",
-    technologies: [
-      "C++",
-      "Tcl/Tk",
-      "Networking",
-      "Distributed Systems",
-    ],
+    technologies: ["C++", "Tcl/Tk", "Networking", "Distributed Systems"],
     current: false,
   },
   {
@@ -194,13 +156,7 @@ const experiences = [
     company: "Redington",
     description:
       "Developed quantitative libraries and Monte Carlo simulation tooling within a distributed application environment, combining mathematical modelling with software engineering.",
-    technologies: [
-      "C++",
-      "C#",
-      "Perl",
-      "Monte Carlo",
-      "SQL Server",
-    ],
+    technologies: ["C++", "C#", "Perl", "Monte Carlo", "SQL Server"],
     current: false,
   },
   {
@@ -209,13 +165,7 @@ const experiences = [
     company: "Asteri Capital",
     description:
       "Combined financial markets analysis with hands-on engineering, developing pricing models and trading tools while supporting market data connectivity and trading infrastructure.",
-    technologies: [
-      "C++",
-      "C#",
-      "Perl",
-      "SQL Server",
-      "Financial Modelling",
-    ],
+    technologies: ["C++", "C#", "Perl", "SQL Server", "Financial Modelling"],
     current: false,
   },
   {
@@ -224,28 +174,21 @@ const experiences = [
     company: "Vistek / Pro-Bel",
     description:
       "Developed mission-critical distributed hardware control and monitoring software. Worked on multithreaded Linux servers, dynamic plugin architectures and frontend applications supporting continuous broadcast operations.",
-    technologies: [
-      "C",
-      "C++",
-      "Linux",
-      "Java",
-      "Perl",
-      "Multithreading",
-    ],
+    technologies: ["C", "C++", "Linux", "Java", "Perl", "Multithreading"],
     current: false,
   },
 ];
 
 export const Experience = () => {
   const [showAll, setShowAll] = useState(false);
-  
-  const visibleExperiences = showAll 
-    ? experiences
-    : experiences.slice(0, 6);
 
+  const visibleExperiences = showAll ? experiences : experiences.slice(0, 6);
 
   return (
-    <section id="experience" className="py-16 lg:py-20 relative overflow-hidden">
+    <section
+      id="experience"
+      className="py-16 lg:py-20 relative overflow-hidden"
+    >
       <div
         className="absolute top-1/2 left-1/4 w-96
        h-96 bg-primary/5 rounded-full blur-3xl -translate-y-1/2"
@@ -260,21 +203,21 @@ export const Experience = () => {
           >
             Career Journey
           </span>
-        <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-foreground">
-  A career shaped by
-  <span className="font-serif italic font-normal text-primary">
-    {" "}curiosity and change.
-  </span>
-</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-foreground">
+            A career shaped by
+            <span className="font-serif italic font-normal text-primary">
+              {" "}
+              curiosity and change.
+            </span>
+          </h2>
 
-<p className="text-muted-foreground animate-fade-in animation-delay-200">
-  A multidisciplinary journey across financial markets,
-  quantitative analysis, software engineering, network engineering and data
-  infrastructure, connecting business understanding
-  with technical expertise.
-</p>
+          <p className="text-muted-foreground animate-fade-in animation-delay-200">
+            A multidisciplinary journey across financial markets, quantitative
+            analysis, software engineering, network engineering and data
+            infrastructure, connecting business understanding with technical
+            expertise.
+          </p>
         </div>
-
         {/* Timeline Start */}
         <div className="relative">
           <div className="timeline-glow absolute left-0 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-primary/70 via-primary/30 to-transparent md:-translate-x-1/2" />
@@ -331,26 +274,25 @@ export const Experience = () => {
                 </div>
               </div>
             ))}
-            </div>
-        </div> {/* Timeline End */}
+          </div>
+        </div>{" "}
+        {/* Timeline End */}
         <div className="mt-12 flex flex-col items-center gap-3">
-            <AnimatedBorderButton
-                onClick={() => setShowAll(!showAll)}
-            >
-                {showAll? "Show less" : "Explore earlier experience"}
+          <AnimatedBorderButton onClick={() => setShowAll(!showAll)}>
+            {showAll ? "Show less" : "Explore earlier experience"}
 
-                {showAll? (
-                    <ChevronUp className="w-5 h-5" />
-                ) : (
-                    <ChevronDown className="w-5 h-5" />
-                )}
-            </AnimatedBorderButton>
-
-            {!showAll && (
-                <p className="text-xs text-muted-foreground">
-                    { experiences.length - 6} additional career highlights
-                </p>
+            {showAll ? (
+              <ChevronUp className="w-5 h-5" />
+            ) : (
+              <ChevronDown className="w-5 h-5" />
             )}
+          </AnimatedBorderButton>
+
+          {!showAll && (
+            <p className="text-xs text-muted-foreground">
+              {experiences.length - 6} additional career highlights
+            </p>
+          )}
         </div>
       </div>
     </section>

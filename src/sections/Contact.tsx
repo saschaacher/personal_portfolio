@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/Button";
 import { useState } from "react";
-import emailjs from "@emailjs/browser";
+import emailjs, { EmailJSResponseStatus } from "@emailjs/browser";
 import type { FormEvent } from "react";
 
 const contactInfo = [
@@ -59,7 +59,7 @@ export const Contact = () => {
 
       if (!serviceId || !templateId || !publicKey) {
         throw new Error(
-          "EmailJS configuration is missing. Please check your environment variables."
+          "EmailJS configuration is missing. Please check your environment variables.",
         );
       }
 
@@ -71,7 +71,7 @@ export const Contact = () => {
           email: formData.email,
           message: formData.message,
         },
-        publicKey
+        publicKey,
       );
 
       setSubmitStatus({
@@ -85,7 +85,8 @@ export const Contact = () => {
       setSubmitStatus({
         type: "error",
         message:
-          error.text || "Failed to send message. Please try again later.",
+          (err instanceof EmailJSResponseStatus && err.text) ||
+          "Failed to send message. Please try again later.",
       });
     } finally {
       setIsLoading(false);
@@ -142,7 +143,6 @@ export const Contact = () => {
               <div>
                 <label
                   htmlFor="email"
-                  type="email"
                   className="block text-sm font-medium mb-2"
                 >
                   Email
@@ -260,4 +260,3 @@ export const Contact = () => {
     </section>
   );
 };
-

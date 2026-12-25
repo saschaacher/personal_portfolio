@@ -27,7 +27,6 @@ const highlights = [
   },
 ];
 
-
 export const About = () => {
   return (
     <section id="about" className="py-16 lg:py-20 relative overflow-hidden">
@@ -41,37 +40,36 @@ export const About = () => {
               </span>
             </div>
 
-            
             <h2 className="text-4xl md:text-5xl font-bold leading-tight animate-fade-in animation-delay-100 text-foreground">
               Driven by curiosity,
               <span className="font-serif italic font-normal text-primary">
-                {" "}grounded in engineering.
+                {" "}
+                grounded in engineering.
               </span>
             </h2>
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
-                <p>
-                  My fascination with technology began at the age of 13,
-                  driven by a curiosity about how things work and how
-                  they could work better. That curiosity has stayed with
-                  me throughout my career, from financial markets and
-                  quantitative analysis to software and data engineering.
-                </p>
-                <p>
-                  Today, I build systems that bring together software,
-                  data, cloud infrastructure and artificial intelligence.
-                  I'm particularly interested in bridging the gap between
-                  experimental ideas and reliable, production-ready
-                  solutions.
-                </p>
-                <p>
-                  I believe technology should simplify complexity, not
-                  create more of it. I value practical engineering,
-                  independent thinking and continuous learning, with
-                  a healthy curiosity for what comes next.
-                </p>
+              <p>
+                My fascination with technology began at the age of 13, driven by
+                a curiosity about how things work and how they could work
+                better. That curiosity has stayed with me throughout my career,
+                from financial markets and quantitative analysis to software and
+                data engineering.
+              </p>
+              <p>
+                Today, I build systems that bring together software, data, cloud
+                infrastructure and artificial intelligence. I'm particularly
+                interested in bridging the gap between experimental ideas and
+                reliable, production-ready solutions.
+              </p>
+              <p>
+                I believe technology should simplify complexity, not create more
+                of it. I value practical engineering, independent thinking and
+                continuous learning, with a healthy curiosity for what comes
+                next.
+              </p>
             </div>
-            
+
             <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
               <p className="text-2xl font-serif italic text-primary">
                 Move fast. Then make it last.

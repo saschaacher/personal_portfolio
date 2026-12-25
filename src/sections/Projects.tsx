@@ -52,15 +52,16 @@ export const Projects = () => {
             Featured Work
           </span>
           <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-foreground">
-              From ideas to
-              <span className="font-serif italic font-normal text-primary">
-              {" "}real applications.
-              </span>
+            From ideas to
+            <span className="font-serif italic font-normal text-primary">
+              {" "}
+              real applications.
+            </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-              A collection of independent projects exploring the
-              intersection of software engineering, artificial
-              intelligence and real-world challenges.
+            A collection of independent projects exploring the intersection of
+            software engineering, artificial intelligence and real-world
+            challenges.
           </p>
         </div>
 
