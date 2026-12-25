@@ -1,3 +1,6 @@
+[![CI](https://github.com/saschaacher/personal_portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/saschaacher/personal_portfolio/actions/w
+orkflows/ci.yml)
+
 # Portfolio website
 
 Personal portfolio of Sascha Acher, built with React, TypeScript, Vite and Tailwind CSS. The contact form sends messages through [EmailJS](https://www.emailjs.com).
