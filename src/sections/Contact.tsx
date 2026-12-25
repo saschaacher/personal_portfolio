@@ -22,7 +22,7 @@ const contactInfo = [
     icon: Phone,
     label: "Phone",
     value: "+44 7883273311",
-    href: "tel:+447837788327",
+    href: "tel:+447883273311",
   },
   {
     icon: MapPin,

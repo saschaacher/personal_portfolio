@@ -1,4 +1,3 @@
-import { Button } from "@/components/Button";
 import {
   ArrowRight,
   ChevronDown,
@@ -101,9 +100,16 @@ export const Hero = () => {
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <Button size="lg">
+              <a
+                href="#experience"
+                className="inline-flex items-center justify-center gap-2
+      px-8 py-4 text-lg font-medium rounded-full
+      bg-primary text-primary-foreground
+      hover:bg-primary/90 shadow-lg shadow-primary/25
+      transition-colors"
+              >
                 Explore my work <ArrowRight className="w-5 h-5" />
-              </Button>
+              </a>
               <AnimatedBorderButton
                 onClick={() => {
                   const link = document.createElement("a");

@@ -3,6 +3,7 @@ import logo from "@/assets/images/logo-web.png";
 const navLinks = [
   { href: "#about", label: "About" },
   { href: "#experience", label: "Experience" },
+  { href: "#services", label: "Services" },
 ];
 
 export const Navbar = () => {

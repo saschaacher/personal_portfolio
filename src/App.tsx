@@ -5,7 +5,7 @@ import { About } from "@/sections/About";
 // import { CaseStudies } from "@/sections/CaseStudies";
 import { Experience } from "@/sections/Experience";
 // import { Skills } from "@/sections/Skills";
-// import { Services } from "@/sections/Services";
+import { Services } from "@/sections/Services";
 // import { Testimonials } from "@/sections/Testimonials";
 import { Contact } from "@/sections/Contact";
 import { Footer } from "./layout/Footer";
@@ -18,6 +18,7 @@ function App() {
         <Hero />
         <About />
         <Experience />
+        <Services />
         <Contact />
         {/*            <Projects /> */}
         {/*            <CaseStudies />
