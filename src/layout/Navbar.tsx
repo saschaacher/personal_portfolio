@@ -7,7 +7,11 @@ const navLinks = [
 
 export const Navbar = () => {
     return (
-        <header className="fixed inset-x-0 top-0 z-50 bg-transparent py-5">
+<header className="fixed inset-x-0 top-0 z-50 py-5
+    bg-background
+    supports-backdrop-filter:bg-background/70
+    supports-backdrop-filter:backdrop-blur-xl
+    border-b border-border/40">
             <nav className="container mx-auto flex items-center justify-between gap-2 px-4 md:px-6">
                 <a href="#home" aria-label="Sascha Acher - Home">
                     <img

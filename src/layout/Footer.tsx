@@ -7,6 +7,7 @@ const socialLinks = [
 ];
 
 const footerLinks = [
+  { href: "#home", label: "Home" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
 ];

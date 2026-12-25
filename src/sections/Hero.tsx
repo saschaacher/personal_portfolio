@@ -31,7 +31,8 @@ const skills = [
 
 export const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden">
+<section id="home" className="relative overflow-hidden">
+{/*    <section className="relative min-h-screen flex items-center overflow-hidden"> */}
       {/* Bg */}
 {/*    <div className="absolute inset-0">
         <img
@@ -62,7 +63,7 @@ export const Hero = () => {
       </div>
 
       {/* Content */}
-      <div className="container mx-auto px-6 pt-32 pb-20 relative z-10">
+      <div className="container mx-auto px-6 pt-12 pb-24 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Column - Text Content */}
           <div className="space-y-8">
@@ -114,21 +115,35 @@ export const Hero = () => {
 
             {/* Social Links */}
             <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
-              <span className="text-sm text-muted-foreground">Follow me: </span>
-              {[
-                { icon: Github, href: "#" },
-                { icon: Linkedin, href: "#" },
-                { icon: Twitter, href: "#" },
-              ].map((social, idx) => (
-                <a
-                  key={idx}
-                  href={social.href}
-                  className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
-                >
-                  {<social.icon className="w-5 h-5" />}
-                </a>
-              ))}
-            </div>
+              <span className="text-sm text-muted-foreground">
+                Find me on:
+              </span>
+
+            {[
+                {
+                  icon: Github,
+                  href: "https://github.com/saschaacher",
+                  label: "GitHub",
+                },
+                {
+                  icon: Linkedin,
+                  href: "https://www.linkedin.com/in/sashaacher/",
+                  label: "LinkedIn",
+                },
+              ].map((social) => (
+            <a
+              key={social.label}
+              href={social.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={social.label}
+              className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
+            >
+                <social.icon className="w-5 h-5" />
+            </a>
+          ))}
+        </div>
+
           </div>
           {/* Right Column - Profile Image */}
           <div className="relatice animate-fade-in animation-delay-300">

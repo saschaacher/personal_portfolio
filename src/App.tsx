@@ -14,7 +14,7 @@ function App() {
   return (
     <div className="min-h-screen overflow-x-hidden">
         <Navbar />
-        <main>
+        <main className="pt-24">
             <Hero />
             <About />
             <Experience />
