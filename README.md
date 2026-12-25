@@ -1,5 +1,4 @@
-[![CI](https://github.com/saschaacher/personal_portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/saschaacher/personal_portfolio/actions/w
-orkflows/ci.yml)
+[![CI](https://github.com/saschaacher/personal_portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/saschaacher/personal_portfolio/actions/workflows/ci.yml)
 
 # Portfolio website
 
