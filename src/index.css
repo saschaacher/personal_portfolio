@@ -1,0 +1,233 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core palette */
+  --color-background: #fcfaf9;
+  --color-foreground: #211d24;
+
+  --color-card: #ffffff;
+
+  /* Brand */
+  --color-primary: #54223f;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #f3edf0;
+  --color-secondary-foreground: #54223f;
+
+  /* Neutral tones */
+  --color-muted: #eee8eb;
+  --color-muted-foreground: #756b73;
+
+  --color-border: #e4dbe0;
+  --color-surface: #f7f3f5;
+
+  /* Brand accents */
+  --color-highlight: #a66a82;
+  --color-rose: #b77b92;
+  --color-lavender: #eee2e9;
+  --color-plum: #54223f;
+
+  /* Typography */
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  /* Border radius */
+  --radius: 0.75rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--color-primary);
+    color: var(--color-primary-foreground);
+  }
+}
+
+@layer components {
+  .glass {
+    background-color: color-mix(
+      in srgb,
+      var(--color-card) 70%,
+      transparent
+    );
+    backdrop-filter: blur(16px);
+    border: 1px solid
+      color-mix(in srgb, var(--color-border) 70%, transparent);
+  }
+
+  .glass-strong {
+    background-color: color-mix(
+      in srgb,
+      var(--color-card) 90%,
+      transparent
+    );
+    backdrop-filter: blur(24px);
+    border: 1px solid var(--color-border);
+  }
+
+  .glow-text {
+    text-shadow: 0 0 20px
+      color-mix(in srgb, var(--color-rose) 15%, transparent);
+  }
+
+  .glow-border {
+    box-shadow:
+      0 4px 24px
+        color-mix(in srgb, var(--color-primary) 8%, transparent),
+      inset 0 0 12px
+        color-mix(in srgb, var(--color-rose) 3%, transparent);
+  }
+}
+
+@layer utilities {
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+      filter: blur(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+  }
+
+  @keyframes slow-drift {
+    0%,
+    100% {
+      transform: translate(0, 0);
+    }
+    25% {
+      transform: translate(20px, -30px);
+    }
+    50% {
+      transform: translate(-15px, -20px);
+    }
+    75% {
+      transform: translate(30px, 10px);
+    }
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.8s ease-out both;
+  }
+
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
+
+  .animate-marquee {
+    animation: marquee 30s linear infinite;
+  }
+
+  .animation-delay-100 {
+    animation-delay: 100ms;
+  }
+
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+
+  .animation-delay-300 {
+    animation-delay: 300ms;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+
+  .animation-delay-500 {
+    animation-delay: 500ms;
+  }
+
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+
+  .animation-delay-800 {
+    animation-delay: 800ms;
+  }
+
+  @keyframes animated-border {
+    0% {
+      stroke-dashoffset: 400;
+    }
+    100% {
+      stroke-dashoffset: -550;
+    }
+  }
+
+  .group:hover .animated-border-path {
+    animation: animated-border 1.5s linear infinite;
+  }
+
+  .animated-border:hover {
+    background-color: color-mix(
+      in srgb,
+      var(--color-rose) 8%,
+      transparent
+    );
+    backdrop-filter: blur(16px);
+    box-shadow: 0 4px 24px
+      color-mix(in srgb, var(--color-primary) 10%, transparent);
+  }
+
+  .timeline-glow {
+    box-shadow:
+      0 0 12px
+        color-mix(in srgb, var(--color-primary) 15%, transparent),
+      0 0 24px
+        color-mix(in srgb, var(--color-rose) 10%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
